@@ -1,0 +1,18 @@
+﻿reaction_thermochemistry_project,Ketoprofen enolization
+energy_recipe,Gibbs free energy as calculated
+reference_state_id,state-mybqt820-e0jmfk
+reference_display_value,0,kJ/mol
+standard_state,ORCA as printed
+valid,true
+blockers,0
+warnings,3
+
+series,state,role,absolute_hartree,graph_energy_kJ_mol,composition,charge,components,recipe,source_records,derivation
+Pathway 1,Ketoprofen,Reactant,-844.2062406251192,0,C16H14O3,0,1×Ketoprofen acid · AIMNet2,Gibbs free energy as calculated,Ketoprofen acid · AIMNet2:thermochemistry.0.freeEnergyG@project:unresolved,
+Pathway 1,TS,Transition state,-844.0835966608348,322.00168401309645,C16H14O3,0,1×Enolization TS · AIMNet2,Gibbs free energy as calculated,Enolization TS · AIMNet2:thermochemistry.0.freeEnergyG@project:unresolved,
+Pathway 1,Enediol,Product,-844.1735154494045,85.91993704097962,C16H14O3,0,1×Ketoprofen enediol · AIMNet2,Gibbs free energy as calculated,Ketoprofen enediol · AIMNet2:thermochemistry.0.freeEnergyG@project:unresolved,
+
+connections
+series,from,to,delta_kJ_mol,forward_barrier_kJ_mol,reverse_barrier_kJ_mol,label,balance_waiver
+Pathway 1,Ketoprofen,TS,322.00168401309645,322.00168401309645,,,
+Pathway 1,TS,Enediol,-236.08174697211683,,236.08174697211683,,

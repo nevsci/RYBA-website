@@ -9,13 +9,13 @@ This repository publishes the static website at https://ryba.nevesely.science.
 - Match the main website palette: cream #F7F4EE, text #2B2B2B, teal #2F5D62, hover #163A40, navigation #af9d83, border #BFB4A5, footer #D9D0C3, muted #5E564D.
 - Match its fonts: IBM Plex Sans for headings/navigation/buttons, IBM Plex Serif for body text.
 - Preserve the supplied default RYBA logo and the alternate larger-fish logo. Swap to the alternate on hover and keyboard focus; keep the touch toggle.
-- Features is primarily text, Overview is primarily visual, Downloads lists the shared application files. Overview has seven views: geometry/input, combined IR–UV–Vis–NMR spectra, thermochemistry, GOAT, coordinate scans, conformer search, and the SI generator. The Conformer Search and SI Generator views each use two user-supplied RYBA images. Keep the spectra and force-field scan capabilities explicit.
+- Features is primarily text, Overview is primarily visual, Downloads lists the shared application files. Overview has eleven views: geometry/input, combined IR–UV–Vis–NMR spectra, thermochemistry, GOAT, coordinate scans, conformer search, the SI generator, and four calculated in RYBA itself (UV–Vis, transition states, pKa and redox, molecular libraries). The Conformer Search and SI Generator views each use two user-supplied RYBA images. Keep the spectra and force-field scan capabilities explicit.
 - Features ends with the local calculations (id="calculations"): what RYBA calculates itself, the methods, and molecular libraries. Update it from the application's own Guide when methods change.
 - Keep CNAME set to ryba.nevesely.science and preserve .nojekyll. Hosting is GitHub Pages in this repository.
 
 ## Release history and numbering
 
-- Use Roman numerals for all website sequence markers. Main sections use larger framed I–IV tiles; features use smaller I–VIII markers, Overview tabs I–VII, and tutorial outlines I–III. Preserve the existing square frames, palette and typographic hierarchy. Do not change chemical symbols or numeric scientific data inside images or prose.
+- Use Roman numerals for all website sequence markers. Main sections use larger framed I–IV tiles; features use smaller I–VIII markers, Overview tabs I–XI, tutorials I–III and the steps inside each tutorial. Preserve the existing square frames, palette and typographic hierarchy. Do not change chemical symbols or numeric scientific data inside images or prose.
 - Keep the native, initially collapsed Older versions disclosure below the latest downloads. It currently has no release entries; do not list the current release as an older version.
 - When publishing a new compiled RYBA release, preserve the currently published version's immutable, versioned files in nevsci/nevsci.github.io. Do not overwrite or delete them.
 - Upload new binaries once, to the main website repository. Update its downloads.md and this website's latest HTML links/version labels to those same new files.
@@ -33,9 +33,10 @@ This repository publishes the static website at https://ryba.nevesely.science.
 ## Tutorials and examples
 
 - Keep Tutorials & Examples between Overview and Downloads, linked from the main navigation. Preserve section order and Roman numerals: I Features, II Overview, III Tutorials, IV Downloads.
-- The section is currently under construction. Keep the notice and planned-example wording until complete, verified guides and usable sample files are published.
-- Initial topics are ORCA input preparation, UV–Vis spectrum generation from TD-DFT results, and thermochemical diagrams.
-- Do not add dead tutorial/download links or present the outlines as finished guides. Real screenshots and sample files can replace the planned outlines when ready.
+- The section holds three worked tutorials with ketoprofen: ORCA input preparation, UV–Vis spectrum calculated in RYBA, and the enolization transition state with its Gibbs energy diagram. Each is a native details element with numbered steps, screenshots and example files.
+- Screenshots (assets/img/tutorial-*.png, overview-uvvis-local, overview-transition-state, overview-pka, overview-redox, overview-library-*) and files in assets/examples/ come from real RYBA 1.43.0 calculations. Numbers in the text must match them. When a calculation is repeated, replace screenshot, files and text together.
+- Example files are small results of published molecules only. Check them for personal paths and unpublished structures before adding them. RYBA itself is never stored here.
+- State the method, phase and expected error with every calculated value. Do not present the direct hydrogen shift as the mechanism in solution.
 
 ## Overview images
 

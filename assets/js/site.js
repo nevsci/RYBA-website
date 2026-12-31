@@ -159,3 +159,14 @@ if (overviewLightbox && typeof overviewLightbox.showModal === 'function') {
   });
   overviewLightbox.addEventListener('close', () => previousImageLink?.focus());
 }
+
+// A link to a tutorial opens it as well as scrolling to it.
+function openLinkedTutorial() {
+  const target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  if (target && target.matches('details.tutorial') && !target.open) {
+    target.open = true;
+    target.scrollIntoView();
+  }
+}
+window.addEventListener('hashchange', openLinkedTutorial);
+openLinkedTutorial();
