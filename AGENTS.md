@@ -33,8 +33,8 @@ This repository publishes the static website at https://ryba.nevesely.science.
 ## Tutorials and examples
 
 - Keep Tutorials & Examples between Overview and Downloads, linked from the main navigation. Preserve section order and Roman numerals: I Features, II Overview, III Tutorials, IV Downloads.
-- The section holds three worked tutorials: ORCA input preparation and a UV–Vis spectrum calculated in RYBA, both with ketoprofen, and the Claisen rearrangement of allyl phenyl ether with its transition state and Gibbs energy diagram. Each is a native details element with numbered steps, screenshots and example files.
-- Screenshots (assets/img/tutorial-*.png, overview-uvvis-local, overview-claisen-ts, overview-pka, overview-redox, overview-library-*) and files in assets/examples/ come from real RYBA calculations (1.43.0, the Claisen example 1.43.1-dev.80). Numbers in the text must match them. When a calculation is repeated, replace screenshot, files and text together.
+- The section holds three worked tutorials: ORCA input preparation and a UV–Vis spectrum calculated in RYBA, both with ketoprofen, and the hydroboration of propene with both transition states, a Gibbs energy diagram and the predicted product ratio. Each is a native details element with numbered steps, screenshots and example files.
+- Screenshots (assets/img/tutorial-*.png, overview-uvvis-local, overview-hydroboration-ts, overview-pka, overview-redox, overview-library-*) and files in assets/examples/ come from real RYBA calculations (1.43.0, the hydroboration example 1.43.1-dev.81). Numbers in the text must match them. When a calculation is repeated, replace screenshot, files and text together.
 - Example files are small results of published molecules only. Check them for personal paths and unpublished structures before adding them. RYBA itself is never stored here.
 - State the method, phase and expected error with every calculated value. Do not present the direct hydrogen shift as the mechanism in solution.
 

@@ -1,0 +1,22 @@
+﻿reaction_thermochemistry_project,Hydroboration of propene
+energy_recipe,Gibbs free energy as calculated
+reference_state_id,state-myc2lkii-1obcln
+reference_display_value,0,kJ/mol
+standard_state,as calculated
+valid,true
+blockers,0
+warnings,0
+
+series,state,role,absolute_hartree,graph_energy_kJ_mol,composition,charge,components,recipe,source_records,derivation
+Pathway 1,Propylborane,Product,-144.4285717881053,-83.82155582387622,C3H9B,0,1×Propylborane · OrbMol,Gibbs free energy as calculated,Propylborane · OrbMol:thermochemistry.0.freeEnergyG@project:unresolved,
+Pathway 1,TS anti-Markovnikov,Transition state,-144.39384227259055,7.360774639424341,C3H9B,0,1×TS anti-Markovnikov · OrbMol,Gibbs free energy as calculated,TS anti-Markovnikov · OrbMol:thermochemistry.0.freeEnergyG@project:unresolved,
+Pathway 1,Propene–BH₃ complex,Reactant,-144.3966458435866,0,C3H9B,0,1×Propene–BH3 complex · OrbMol,Gibbs free energy as calculated,Propene–BH3 complex · OrbMol:thermochemistry.0.freeEnergyG@project:unresolved,
+Pathway 1,TS Markovnikov,Transition state,-144.39026448599958,16.754252044142973,C3H9B,0,1×TS Markovnikov · OrbMol,Gibbs free energy as calculated,TS Markovnikov · OrbMol:thermochemistry.0.freeEnergyG@project:unresolved,
+Pathway 1,Isopropylborane,Product,-144.42685348726997,-79.3101576001845,C3H9B,0,1×Isopropylborane · OrbMol,Gibbs free energy as calculated,Isopropylborane · OrbMol:thermochemistry.0.freeEnergyG@project:unresolved,
+
+connections
+series,from,to,delta_kJ_mol,forward_barrier_kJ_mol,reverse_barrier_kJ_mol,label,balance_waiver
+Pathway 1,Propylborane,TS anti-Markovnikov,91.18233046330057,91.18233046330057,,,
+Pathway 1,TS anti-Markovnikov,Propene–BH₃ complex,-7.360774639424341,,7.360774639424341,,
+Pathway 1,Propene–BH₃ complex,TS Markovnikov,16.754252044142973,16.754252044142973,,,
+Pathway 1,TS Markovnikov,Isopropylborane,-96.06440964432747,,96.06440964432747,,
