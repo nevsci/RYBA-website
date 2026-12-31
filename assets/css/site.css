@@ -91,3 +91,26 @@
 .preview-panel:has(.overview-gallery) .preview-layout{align-items:start}
 .overview-availability{border-left:2px solid var(--accent);padding-left:12px}
 @media(max-width:520px){.overview-gallery-pair{grid-template-columns:1fr}}
+
+/* Local calculations, methods and molecular libraries */
+.calculations{border-top:1px solid var(--line);margin-top:34px;padding-top:58px;scroll-margin-top:90px}
+#library{scroll-margin-top:90px}
+.calculations .section-header{margin-bottom:34px}
+.calculations h3{font-size:34px;line-height:1.15;letter-spacing:-.03em;margin:0}
+.calculations h4{font:600 20px/1.3 var(--sans);letter-spacing:-.02em;margin:0 0 14px}
+.calculations p,.calculations li,.calculation-list dd{font-size:15px;line-height:1.75;color:var(--muted)}
+.calculation-list{display:grid;grid-template-columns:1fr 1fr;column-gap:66px;margin:0 0 46px}
+.calculation-list>div{border-top:1px solid var(--line);padding:18px 0}
+.calculation-list dt{font:600 16px/1.4 var(--sans);margin-bottom:5px}
+.calculation-list dd{margin:0}
+.calculation-details{display:grid;grid-template-columns:1fr 1fr;gap:66px}
+.calculation-details>div{min-width:0}
+.calculation-details p{margin:0 0 14px}
+.calculation-details ul{margin:0 0 14px;padding-left:20px}
+.method-table{width:100%;border-collapse:collapse;margin-bottom:16px}
+.method-table th,.method-table td{border-top:1px solid var(--line);padding:10px 0;text-align:left;vertical-align:top;font-size:14px;line-height:1.55}
+.method-table th{font-family:var(--sans);font-weight:600;width:36%;padding-right:16px}
+.method-table td{color:var(--muted)}
+.calculations .calculation-note{border-left:2px solid var(--accent);padding-left:12px;font-size:14px}
+@media(max-width:1000px){.calculation-list,.calculation-details{column-gap:35px}}
+@media(max-width:760px){.calculation-list,.calculation-details{grid-template-columns:1fr}.calculation-details{gap:34px}.calculations{padding-top:38px}.calculations h3{font-size:28px}}

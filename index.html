@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#af9d83">
-  <meta name="description" content="RYBA is an ORCA input generator and output analyser for Windows, Linux and macOS. Prepare calculations, explore structures and compare spectra and conformers.">
+  <meta name="description" content="RYBA runs fast local calculations, prepares ORCA inputs and analyses the results on Windows, Linux and macOS. Explore conformers, spectra, pKa, redox potentials and transition states.">
   <meta name="author" content="Tomáš Neveselý">
   <title>RYBA — ORCA Input Generator &amp; Output Analyser</title>
   <link rel="canonical" href="https://ryba.nevesely.science/">
@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=20261113-overview">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261231-calculations">
   <script src="assets/js/site.js" defer></script>
   <script src="assets/js/analytics.js" defer></script>
   <script data-goatcounter="https://nevesely.goatcounter.com/count" src="https://gc.zgo.at/count.js" defer></script>
@@ -48,9 +48,9 @@
     <div class="shell">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow">ORCA input generator &amp; analysis tools</p>
+          <p class="eyebrow">Local calculations, ORCA inputs &amp; analysis</p>
           <h1 id="hero-title">From input<br>to <span>insight.</span></h1>
-          <p class="hero-description">Prepare ORCA calculations, analyse spectra and conformers, and turn your results into editable supporting information. The local-compute preview also searches for low-energy conformers directly in RYBA.</p>
+          <p class="hero-description">Prepare ORCA calculations, analyse spectra and conformers, and turn your results into editable supporting information. RYBA also <a href="#calculations">calculates directly on your computer</a>: conformers, spectra, pKa, redox potentials, transition states and whole molecular libraries.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#downloads">Download RYBA <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a>
             <a class="button button-secondary" href="#overview">Take a look <span aria-hidden="true">↗</span></a>
@@ -79,9 +79,50 @@
         <article class="feature"><span class="feature-number" aria-hidden="true">III /</span><div><h3>Make sense of the output</h3><p>Find the important results without searching through the whole output file. Inspect calculation progress, energies, geometries and method information in a structured view.</p><div class="feature-tags"><span class="tag">Output reader</span><span class="tag">Calculation summary</span></div></div></article>
         <article class="feature" id="feature-spectra"><span class="feature-number" aria-hidden="true">IV /</span><div><h3>Explore IR, UV–Vis &amp; NMR</h3><p>Process calculated IR, UV–Vis and NMR results in RYBA. Plot vibrational bands and electronic transitions, work with NMR shieldings and references, and adjust the spectra for comparison and export.</p><div class="feature-tags"><span class="tag">IR &amp; UV–Vis</span><span class="tag">NMR workshop</span></div></div></article>
         <article class="feature"><span class="feature-number" aria-hidden="true">V /</span><div><h3>Map the energy landscape</h3><p>Bring reaction states together in thermochemical profiles. Compare relative energies and barriers, choose the reference and energy type, and include molecular structures in the exported diagram.</p><div class="feature-tags"><span class="tag">Thermochemistry</span><span class="tag">Energy profiles</span></div></div></article>
-        <article class="feature" id="feature-goat"><span class="feature-number" aria-hidden="true">VI /</span><div><h3>Search and compare conformers</h3><p>Run a conformer search in the local-compute preview, or pair an ORCA GOAT output with its final ensemble. Compare structures and relative energies, use a ghost overlay to see where geometries differ, and export selected candidates for further calculations.</p><div class="feature-tags"><span class="tag">Conformer search</span><span class="tag">GOAT explorer</span></div></div></article>
+        <article class="feature" id="feature-goat"><span class="feature-number" aria-hidden="true">VI /</span><div><h3>Search and compare conformers</h3><p>Run a conformer search directly in RYBA, or pair an ORCA GOAT output with its final ensemble. Compare structures and relative energies, use a ghost overlay to see where geometries differ, and export selected candidates for further calculations.</p><div class="feature-tags"><span class="tag">Conformer search</span><span class="tag">GOAT explorer</span></div></div></article>
         <article class="feature" id="feature-scans"><span class="feature-number" aria-hidden="true">VII /</span><div><h3>Scan molecular coordinates</h3><p>Run coordinate scans with the integrated force field in the Geometry Workshop. Follow how the energy changes, inspect the geometry at each point and explore conformations before setting up further calculations.</p><div class="feature-tags"><span class="tag">Force-field scans</span><span class="tag">Geometry Workshop</span></div></div></article>
         <article class="feature" id="feature-si"><span class="feature-number" aria-hidden="true">VIII /</span><div><h3>Generate supporting information</h3><p>Collect structures, Cartesian coordinates, energies and methods from ORCA results in Reports &amp; SI. Preview the document and export an editable Word file.</p><div class="feature-tags"><span class="tag">SI generator</span><span class="tag">Word export</span></div></div></article>
+      </div>
+      <div class="calculations" id="calculations">
+        <div class="section-header"><h3>Calculate directly<br>in RYBA.</h3><p class="section-intro">Draw a molecule, paste coordinates or open a file, choose a method and start. These calculations run on your own computer and do not need ORCA. The results open in the same views as your ORCA outputs, and any structure can become the next ORCA input.</p></div>
+        <dl class="calculation-list">
+          <div><dt>Structures</dt><dd>Optimise a geometry, or run a single point, frequencies with thermochemistry and an IR spectrum, or a relaxed coordinate scan.</dd></div>
+          <div><dt>Conformers and stereoisomers</dt><dd>Search conformers and, if you wish, E/Z isomers, diastereomers and enantiomers. Compare energies and populations.</dd></div>
+          <div><dt>UV–Vis and excited states</dt><dd>Calculate singlet and triplet excitations for one structure or a conformer ensemble. TD-DFTB can also relax excited states and estimate emission.</dd></div>
+          <div><dt>pKa and pH</dt><dd>Estimate pKa values in water and organic solvents, with measured reference compounds for five solvents. Calculate the pH and the species present in a mixture.</dd></div>
+          <div><dt>Redox potentials</dt><dd>Estimate one-electron oxidation and reduction potentials in acetonitrile from similar compounds with measured values.</dd></div>
+          <div><dt>Transition states</dt><dd>Draw or paste both sides of a reaction. RYBA searches the path in one or several steps and reports barriers and frequencies.</dd></div>
+          <div><dt>Orbitals, surfaces and charges</dt><dd>Show frontier orbitals, electron and spin density and the electrostatic potential, and calculate partial atomic charges.</dd></div>
+        </dl>
+        <div class="calculation-details">
+          <div>
+            <h4>Methods</h4>
+            <table class="method-table">
+              <tr><th scope="row">MMFF94</th><td>Force field for quick clean-up and first conformers of organic molecules</td></tr>
+              <tr><th scope="row">GFN-FF</th><td>Fast force field that covers more elements</td></tr>
+              <tr><th scope="row">GFN2-xTB</th><td>Semiempirical all-round method, available for every calculation except absorption spectra</td></tr>
+              <tr><th scope="row">g-xTB</th><td>Newer tight-binding method fitted to ωB97M-V reference data</td></tr>
+              <tr><th scope="row">AIMNet2</th><td>Machine-learned potential for 14 common elements, closed-shell molecules</td></tr>
+              <tr><th scope="row">OrbMol</th><td>Machine-learned potential for 83 elements, including ions and radicals</td></tr>
+              <tr><th scope="row">sTD-xTB and sTDA-xTB</th><td>Fast absorption spectra, also for large molecules</td></tr>
+              <tr><th scope="row">TD-DFTB and LC-TD-DFTB</th><td>Absorption, excited-state geometries and emission for H, C, N and O, TD-DFTB also for S and P</td></tr>
+              <tr><th scope="row">QupKake</th><td>Optional machine-learned pKa prediction in water</td></tr>
+            </table>
+            <p class="calculation-note">MMFF94 and AIMNet2 are included in the download. RYBA downloads the other methods when you first use them. On macOS, the xTB methods need version 15 or later, and sTD-xTB, TD-DFTB and QupKake are not available. These methods are fast and approximate, so check important results at a higher level.</p>
+          </div>
+          <div id="library">
+            <h4>Molecular libraries</h4>
+            <p>Turn one molecule into a series. Mark the positions you want to vary and choose the substituents or atoms for each. RYBA generates the derivatives with 3D structures: single substitutions, systematic combinations, or a random or diverse selection. Duplicates and invalid structures are removed.</p>
+            <p>Then screen the whole series with the same settings:</p>
+            <ul>
+              <li>search the conformers of every molecule,</li>
+              <li>compare UV–Vis spectra, absorption maxima and singlet–triplet gaps,</li>
+              <li>estimate pKa values and redox potentials,</li>
+              <li>see how each substituent changes the result compared with the parent molecule.</li>
+            </ul>
+            <p>Filter the table, export it as CSV, or write ORCA inputs for the molecules you select.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -162,11 +203,11 @@
         <div class="preview-panel" id="preview-conformers" aria-labelledby="tab-conformers">
           <div class="preview-layout">
             <div class="preview-copy">
-              <span class="small-label">Local-compute preview</span>
+              <span class="small-label">Calculate</span>
               <h3>Find low-energy conformers.</h3>
-              <p>Start from a molecule in the Geometry Workshop. Run independent sampling passes and see whether they rediscover the lowest-energy structure found. Search eligible E/Z configurations separately, including in rings of eight or more atoms.</p>
+              <p>Start from a molecule in the Geometry Workshop. Run independent sampling passes and see whether they rediscover the lowest-energy structure found. E/Z isomers, diastereomers and enantiomers can be included.</p>
               <p>Review the results in the GOAT Workshop and export numbered ORCA inputs for selected conformers using your active Input Builder settings.</p>
-              <p class="overview-availability">The upcoming desktop package is planned to include MMFF94 and CPU AIMNet2. On supported systems, RYBA downloads the optional xTB engines on first use. The current preview uses the local-compute launcher.</p>
+              <p class="overview-availability">Available in the desktop app with all <a href="#calculations">local methods</a>. The pictures show an earlier version.</p>
             </div>
             <div class="overview-gallery">
               <figure class="overview-figure">
@@ -261,40 +302,48 @@
       <div class="downloads-grid">
         <article class="download-card" aria-labelledby="windows-title">
           <div class="os-heading"><svg class="os-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="m3 6 11-1.5v10H3Zm15-2 11-1.5v12H18ZM3 18h11v10L3 26.5Zm15 0h11v12L18 28.5Z"/></svg><div><h3 class="os-name" id="windows-title">Windows</h3><div class="os-description">64-bit · Installer &amp; portable ZIP</div></div></div>
-          <span class="release" data-release-for="windows-portable">Version 1.41.1</span>
-          <a class="download-link" data-download="windows-setup" href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.41.1-build.45240443539/RYBA_1.41.1_x64-setup.exe" data-goatcounter-click="download-ryba-1.41.1-windows-setup" data-goatcounter-title="RYBA 1.41.1 Windows Installer" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/"><span><span class="download-label">Download installer</span><span class="file-name">RYBA_1.41.1_x64-setup.exe</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a>
-          <a class="download-link" data-download="windows-portable" href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.41.1-build.45240443539/RYBA_1.41.1_windows-x86_64_portable.zip" data-goatcounter-click="download-ryba-1.41.1-windows-portable" data-goatcounter-title="RYBA 1.41.1 Windows Portable ZIP" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/"><span><span class="download-label">Download portable</span><span class="file-name">RYBA_1.41.1_windows-x86_64_portable.zip</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a>
+          <span class="release" data-release-for="windows-portable">Version 1.43.0</span>
+          <a class="download-link" data-download="windows-setup" href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.43.0/RYBA_1.43.0_x64-setup.exe" data-goatcounter-click="download-ryba-1.43.0-windows-setup" data-goatcounter-title="RYBA 1.43.0 Windows Installer" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/"><span><span class="download-label">Download installer</span><span class="file-name">RYBA_1.43.0_x64-setup.exe</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a>
+          <a class="download-link" data-download="windows-portable" href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.43.0/RYBA_1.43.0_windows-x86_64_portable.zip" data-goatcounter-click="download-ryba-1.43.0-windows-portable" data-goatcounter-title="RYBA 1.43.0 Windows Portable ZIP" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/"><span><span class="download-label">Download portable</span><span class="file-name">RYBA_1.43.0_windows-x86_64_portable.zip</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a>
           <p class="download-help">Install RYBA normally, or extract the portable ZIP and launch RYBA.exe.</p>
           <p class="download-help"><strong>Windows SmartScreen:</strong> RYBA is currently unsigned, so Windows may display an “Unknown publisher” warning. Download only from this official site and verify the SHA-256 checksum. If you trust the verified file, Windows may offer “More info → Run anyway”. Do not disable SmartScreen globally.</p>
         </article>
         <article class="download-card" aria-labelledby="linux-title">
           <div class="os-heading"><svg class="os-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 23c-2-4 2-7 2-10V9c0-4 2-6 5-6s5 2 5 6v4c0 3 4 6 2 10M11 14l5-3 5 3M11 14c-2 6-2 12 5 12s7-6 5-12M8 24l-5 4 10 1M24 24l5 4-10 1"/><circle cx="14" cy="8" r=".5"/><circle cx="18" cy="8" r=".5"/></svg><div><h3 class="os-name" id="linux-title">Linux</h3><div class="os-description">Ubuntu 24.04 &amp; compatible · 64-bit</div></div></div>
-          <span class="release" data-release-for="deb">Version 1.41.1</span>
-          <a class="download-link" data-download="deb" href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.41.1-build.45240443539/RYBA_1.41.1_amd64.deb" data-goatcounter-click="download-ryba-1.41.1-linux-deb" data-goatcounter-title="RYBA 1.41.1 Linux DEB" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/"><span><span class="download-label">Download .deb</span><span class="file-name">RYBA_1.41.1_amd64.deb</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a>
-          <a class="download-link" data-download="appimage" href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.41.1-build.45240443539/RYBA_1.41.1_amd64.AppImage" data-goatcounter-click="download-ryba-1.41.1-linux-appimage" data-goatcounter-title="RYBA 1.41.1 Linux AppImage" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/"><span><span class="download-label">Download AppImage</span><span class="file-name">RYBA_1.41.1_amd64.AppImage</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a>
+          <span class="release" data-release-for="deb">Version 1.43.0</span>
+          <a class="download-link" data-download="deb" href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.43.0/RYBA_1.43.0_amd64.deb" data-goatcounter-click="download-ryba-1.43.0-linux-deb" data-goatcounter-title="RYBA 1.43.0 Linux DEB" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/"><span><span class="download-label">Download .deb</span><span class="file-name">RYBA_1.43.0_amd64.deb</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a>
+          <a class="download-link" data-download="appimage" href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.43.0/RYBA_1.43.0_amd64.AppImage" data-goatcounter-click="download-ryba-1.43.0-linux-appimage" data-goatcounter-title="RYBA 1.43.0 Linux AppImage" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/"><span><span class="download-label">Download AppImage</span><span class="file-name">RYBA_1.43.0_amd64.AppImage</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a>
           <p class="download-help">Choose the installer or the self-contained AppImage.</p>
         </article>
         <article class="download-card" aria-labelledby="macos-title">
           <div class="os-heading"><svg class="os-icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="4" width="26" height="19" rx="2"/><path d="M12 23v5m8-5v5M9 28h14M4 19h24"/></svg><div><h3 class="os-name" id="macos-title">macOS</h3><div class="os-description">macOS 14.0+ · Apple Silicon</div></div></div>
-          <span class="release" data-release-for="macos">Version 1.41.1</span>
-          <a class="download-link" data-download="macos" href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.41.1-build.45240443539/RYBA_1.41.1_macos-arm64.app.zip" data-goatcounter-click="download-ryba-1.41.1-macos-arm64" data-goatcounter-title="RYBA 1.41.1 macOS Apple Silicon ZIP" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/"><span><span class="download-label">Download .app.zip</span><span class="file-name">RYBA_1.41.1_macos-arm64.app.zip</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a>
+          <span class="release" data-release-for="macos">Version 1.43.0</span>
+          <a class="download-link" data-download="macos" href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.43.0/RYBA_1.43.0_macos-arm64.app.zip" data-goatcounter-click="download-ryba-1.43.0-macos-arm64" data-goatcounter-title="RYBA 1.43.0 macOS Apple Silicon ZIP" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/"><span><span class="download-label">Download .app.zip</span><span class="file-name">RYBA_1.43.0_macos-arm64.app.zip</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg></a>
           <p class="download-help">For Intel Macs, download the RYBA 1.40.0 universal app under Older versions.</p>
         </article>
       </div>
-      <div class="downloads-bottom"><p>RYBA prepares inputs and analyses results. You will also need ORCA to run quantum chemical calculations.</p><a href="https://nevesely.science/downloads/">Downloads on nevesely.science <span aria-hidden="true">↗</span></a></div>
+      <div class="downloads-bottom"><p>Local calculations work without ORCA. You need ORCA to run the inputs that RYBA prepares for it.</p><a href="https://nevesely.science/downloads/">Downloads on nevesely.science <span aria-hidden="true">↗</span></a></div>
       <details class="release-archive checksum-details" id="download-verification">
-        <summary><span class="archive-summary"><span class="archive-title">Download verification · SHA-256</span><span class="archive-subtitle">RYBA 1.41.1 · verify file integrity</span></span><svg class="archive-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <summary><span class="archive-summary"><span class="archive-title">Download verification · SHA-256</span><span class="archive-subtitle">RYBA 1.43.0 · verify file integrity</span></span><svg class="archive-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
         <div class="archive-content">
           <p>Compare the SHA-256 checksum of your download with the published checksum. This confirms file integrity; a matching hash does not independently prove software safety.</p>
-          <p><a href="https://nevesely.science/assets/projects/RYBA/RYBA_1.41.1_SHA256SUMS.txt">Download checksums for all five packages (.txt)</a></p>
+          <p><a href="https://nevesely.science/assets/projects/RYBA/RYBA_1.43.0_SHA256SUMS.txt">Download checksums for all five packages (.txt)</a></p>
           <p>On Windows, open PowerShell in your download folder and run:</p>
-          <pre class="checksum-command"><code>Get-FileHash -Algorithm SHA256 .\RYBA_1.41.1_x64-setup.exe</code></pre>
+          <pre class="checksum-command"><code>Get-FileHash -Algorithm SHA256 .\RYBA_1.43.0_x64-setup.exe</code></pre>
           <p>For Linux use <code>sha256sum filename</code>; for macOS use <code>shasum -a 256 filename</code>. Compare the result with the checksum file.</p>
         </div>
       </details>
       <details class="release-archive" id="older-versions">
         <summary><span class="archive-summary"><span class="archive-title">Older versions</span><span class="archive-subtitle">Previously published RYBA releases</span></span><svg class="archive-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
         <div class="archive-content">
+          <h3>RYBA 1.41.1</h3>
+          <p>Previously published release. Intermediate builds are not necessarily published.</p>
+          <ul>
+            <li>Windows: <a href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.41.1-build.45240443539/RYBA_1.41.1_x64-setup.exe" data-goatcounter-click="download-ryba-1.41.1-windows-setup" data-goatcounter-title="RYBA 1.41.1 Windows Installer" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/">Installer</a> · <a href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.41.1-build.45240443539/RYBA_1.41.1_windows-x86_64_portable.zip" data-goatcounter-click="download-ryba-1.41.1-windows-portable" data-goatcounter-title="RYBA 1.41.1 Windows Portable ZIP" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/">Portable ZIP</a></li>
+            <li>Linux: <a href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.41.1-build.45240443539/RYBA_1.41.1_amd64.deb" data-goatcounter-click="download-ryba-1.41.1-linux-deb" data-goatcounter-title="RYBA 1.41.1 Linux DEB" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/">.deb</a> · <a href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.41.1-build.45240443539/RYBA_1.41.1_amd64.AppImage" data-goatcounter-click="download-ryba-1.41.1-linux-appimage" data-goatcounter-title="RYBA 1.41.1 Linux AppImage" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/">AppImage</a></li>
+            <li>macOS: <a href="https://github.com/nevsci/nevsci.github.io/releases/download/v1.41.1-build.45240443539/RYBA_1.41.1_macos-arm64.app.zip" data-goatcounter-click="download-ryba-1.41.1-macos-arm64" data-goatcounter-title="RYBA 1.41.1 macOS Apple Silicon ZIP" data-goatcounter-no-session="1" data-goatcounter-referrer="https://ryba.nevesely.science/">Apple Silicon .app.zip</a></li>
+          </ul>
+
           <h3>RYBA 1.40.0</h3>
           <p>Previously published release. Intermediate builds are not necessarily published.</p>
           <ul>

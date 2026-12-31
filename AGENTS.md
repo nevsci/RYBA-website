@@ -10,6 +10,7 @@ This repository publishes the static website at https://ryba.nevesely.science.
 - Match its fonts: IBM Plex Sans for headings/navigation/buttons, IBM Plex Serif for body text.
 - Preserve the supplied default RYBA logo and the alternate larger-fish logo. Swap to the alternate on hover and keyboard focus; keep the touch toggle.
 - Features is primarily text, Overview is primarily visual, Downloads lists the shared application files. Overview has seven views: geometry/input, combined IR–UV–Vis–NMR spectra, thermochemistry, GOAT, coordinate scans, conformer search, and the SI generator. The Conformer Search and SI Generator views each use two user-supplied RYBA images. Keep the spectra and force-field scan capabilities explicit.
+- Features ends with the local calculations (id="calculations"): what RYBA calculates itself, the methods, and molecular libraries. Update it from the application's own Guide when methods change.
 - Keep CNAME set to ryba.nevesely.science and preserve .nojekyll. Hosting is GitHub Pages in this repository.
 
 ## Release history and numbering
