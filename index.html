@@ -278,14 +278,14 @@
               <span class="small-label">Calculated in RYBA</span>
               <h3>Find a transition state.</h3>
               <p>Give RYBA the reactant and the product. It searches the path between them, optimizes the transition state, checks its imaginary vibration and follows it down to both sides.</p>
-              <p>The example is the enolization of ketoprofen, where a hydrogen moves from carbon to oxygen. The expected error of the method is shown next to the barrier.</p>
+              <p>The example is the Claisen rearrangement of allyl phenyl ether. One C–O bond breaks while a new C–C bond forms on the ring.</p>
               <a href="#tutorial-thermo">Follow the tutorial <span aria-hidden="true">↗</span></a>
             </div>
             <figure class="overview-figure">
-              <a class="overview-image-link" href="assets/img/overview-transition-state.png" data-overview-image data-image-title="Reaction path and transition state" data-image-alt="RYBA transition-state result for ketoprofen: 3D structure of the transition state, energy profile with a barrier of 332.71 kJ/mol and the imaginary mode at 2364.8i cm⁻¹." aria-label="View Reaction path and transition state at full size">
-                <span class="overview-image-stage"><img src="assets/img/overview-transition-state.png" width="2058" height="1260" loading="lazy" decoding="async" alt="RYBA transition-state result for ketoprofen: 3D structure of the transition state, energy profile with a barrier of 332.71 kJ/mol and the imaginary mode at 2364.8i cm⁻¹."></span>
+              <a class="overview-image-link" href="assets/img/overview-claisen-ts.png" data-overview-image data-image-title="Reaction path and transition state" data-image-alt="RYBA transition-state result for the Claisen rearrangement: 3D structure of the transition state, energy profile with a barrier of 167.38 kJ/mol and the imaginary mode at 531.1i cm⁻¹." aria-label="View Reaction path and transition state at full size">
+                <span class="overview-image-stage"><img src="assets/img/overview-claisen-ts.png" width="2058" height="1260" loading="lazy" decoding="async" alt="RYBA transition-state result for the Claisen rearrangement: 3D structure of the transition state, energy profile with a barrier of 167.38 kJ/mol and the imaginary mode at 531.1i cm⁻¹."></span>
               </a>
-              <figcaption><span>Ketoprofen enolization · AIMNet2, gas phase</span><a class="overview-open" href="assets/img/overview-transition-state.png" data-overview-image data-image-title="Reaction path and transition state" data-image-alt="RYBA transition-state result for ketoprofen: 3D structure of the transition state, energy profile with a barrier of 332.71 kJ/mol and the imaginary mode at 2364.8i cm⁻¹.">View full image <span aria-hidden="true">↗</span></a></figcaption>
+              <figcaption><span>Claisen rearrangement · AIMNet2, gas phase</span><a class="overview-open" href="assets/img/overview-claisen-ts.png" data-overview-image data-image-title="Reaction path and transition state" data-image-alt="RYBA transition-state result for the Claisen rearrangement: 3D structure of the transition state, energy profile with a barrier of 167.38 kJ/mol and the imaginary mode at 531.1i cm⁻¹.">View full image <span aria-hidden="true">↗</span></a></figcaption>
             </figure>
           </div>
         </div>
@@ -354,7 +354,7 @@
       <div class="shell">
         <div class="section-header">
           <div><p class="section-index"><span aria-hidden="true">III</span> Tutorials &amp; examples</p><h2 id="tutorials-title">Learn RYBA,<br>one example at a time.</h2></div>
-          <p class="section-intro">Three worked examples with one real molecule, the painkiller ketoprofen. Repeat them step by step or open the finished files in RYBA.</p>
+          <p class="section-intro">Three worked examples: two with the painkiller ketoprofen and one with a classic reaction, the Claisen rearrangement. Repeat them step by step or open the finished files in RYBA.</p>
         </div>
         <div class="tutorial-list">
         <details class="tutorial" id="tutorial-input" open>
@@ -461,76 +461,76 @@
           <ul>
             <li><a href="assets/examples/Ketoprofen_UV-Vis_spectrum.svg" download>Ketoprofen_UV-Vis_spectrum.svg</a> <span>Finished figure · 61 KB</span></li>
             <li><a href="assets/examples/Ketoprofen_UV-Vis_spectrum.csv" download>Ketoprofen_UV-Vis_spectrum.csv</a> <span>Spectrum as a table · 41 KB</span></li>
-            <li><a href="assets/examples/Ketoprofen.ryba.zip" download>Ketoprofen.ryba.zip</a> <span>RYBA project with all results of tutorials II and III · 1.1 MB</span></li>
+            <li><a href="assets/examples/Ketoprofen.ryba.zip" download>Ketoprofen.ryba.zip</a> <span>RYBA project with all results, also a path of its enolization · 1.1 MB</span></li>
           </ul>
         </div>
         </details>
         <details class="tutorial" id="tutorial-thermo">
           <summary>
             <span class="tutorial-category"><span aria-hidden="true">III /</span> Thermochemistry</span>
-            <h3>Enolization of ketoprofen: transition state and energy diagram</h3>
-            <span class="tutorial-description">Find the transition state of the hydrogen shift from carbon to oxygen, calculate Gibbs energies and draw the diagram.</span>
+            <h3>Claisen rearrangement: transition state and energy diagram</h3>
+            <span class="tutorial-description">Follow allyl phenyl ether over the transition state to 2-allylphenol, calculate Gibbs energies and draw the diagram.</span>
           </summary>
           <ol class="tutorial-steps">
           <li class="tutorial-step is-text">
-            <div class="tutorial-step-copy"><h4><span aria-hidden="true">I</span> Choose the right conformer</h4><p>The hydrogen on the carbon next to the COOH group moves to the C=O oxygen. Choose a conformer in which the two are close. In <strong>Results</strong> conformer 9 has them 2.5 Å apart, the lowest conformer 3.1 Å. From the lowest one the search failed.</p><p>Select <strong>Use this geometry…</strong>, then <strong>TS search</strong> and <strong>Open TS calculator</strong>.</p></div>
+            <div class="tutorial-step-copy"><h4><span aria-hidden="true">I</span> Start from the right conformer</h4><p>When heated, allyl phenyl ether moves its allyl group from oxygen to the neighbouring ring carbon. This first gives a dienone, which then turns into 2-allylphenol.</p><p>Draw allyl phenyl ether, run <strong>Conformers</strong> with AIMNet2 and select <strong>Open in Results</strong>. In the lowest conformer the end of the allyl group, C1, is 3.5 Å from the ring carbon C10 and 4.5 Å from C6. The new bond should therefore go to C10. The numbers depend on how you drew the molecule. Select <strong>Use this geometry…</strong>, then <strong>TS search</strong> and <strong>Open TS calculator</strong>.</p></div>
           </li>
           <li class="tutorial-step">
-            <div class="tutorial-step-copy"><h4><span aria-hidden="true">II</span> Make the product</h4><p>Select <strong>Copy reactant</strong>, then <strong>Edit in 3D</strong> on the product side. Remove the bond C2⁠–⁠H23 and create O4⁠–⁠H23. Make C3⁠–⁠O4 single and C2⁠–⁠C3 double. All atoms keep their numbers, which the search needs.</p><p>The new O–H bond is still far too long. Confirm with <strong>Use as product</strong>, then select <strong>Fit product bonds</strong>.</p></div>
+            <div class="tutorial-step-copy"><h4><span aria-hidden="true">II</span> Make the product</h4><p>Select <strong>Copy reactant</strong>, then <strong>Edit in 3D</strong> on the product side. Remove the bond C3⁠–⁠O4 and create C1⁠–⁠C10. Make C2⁠–⁠C3 and O4⁠–⁠C5 double, C1⁠–⁠C2 single, and in the ring only C6⁠–⁠C7 and C8⁠–⁠C9 double. All atoms keep their numbers, which the search needs.</p><p>The new bond is still far too long. Confirm with <strong>Use as product</strong>, then select <strong>Fit product bonds</strong>.</p></div>
             <figure class="overview-figure">
-              <a class="overview-image-link" href="assets/img/tutorial-ts-bonds.png" data-overview-image data-image-title="Editing the bonds of the product" data-image-alt="RYBA product editor with the new bond between oxygen O4 and hydrogen H23 selected and the bond type set to single." aria-label="View Editing the bonds of the product at full size">
-                <span class="overview-image-stage"><img src="assets/img/tutorial-ts-bonds.png" width="2058" height="1260" loading="lazy" decoding="async" alt="RYBA product editor with the new bond between oxygen O4 and hydrogen H23 selected and the bond type set to single."></span>
+              <a class="overview-image-link" href="assets/img/tutorial-claisen-bonds.png" data-overview-image data-image-title="Editing the bonds of the product" data-image-alt="RYBA product editor with the new single bond between carbon C1 and ring carbon C10 selected." aria-label="View Editing the bonds of the product at full size">
+                <span class="overview-image-stage"><img src="assets/img/tutorial-claisen-bonds.png" width="2058" height="1260" loading="lazy" decoding="async" alt="RYBA product editor with the new single bond between carbon C1 and ring carbon C10 selected."></span>
               </a>
-              <figcaption><span>Product · new O4–H23 bond</span><a class="overview-open" href="assets/img/tutorial-ts-bonds.png" data-overview-image data-image-title="Editing the bonds of the product" data-image-alt="RYBA product editor with the new bond between oxygen O4 and hydrogen H23 selected and the bond type set to single.">View full image <span aria-hidden="true">↗</span></a></figcaption>
+              <figcaption><span>Product · new C1–C10 bond</span><a class="overview-open" href="assets/img/tutorial-claisen-bonds.png" data-overview-image data-image-title="Editing the bonds of the product" data-image-alt="RYBA product editor with the new single bond between carbon C1 and ring carbon C10 selected.">View full image <span aria-hidden="true">↗</span></a></figcaption>
             </figure>
           </li>
           <li class="tutorial-step">
-            <div class="tutorial-step-copy"><h4><span aria-hidden="true">III</span> Check and start</h4><p>RYBA shows which bonds are formed and broken. If they are right, confirm the review, choose the method and select <strong>Search path</strong>. This example uses AIMNet2 and took about four minutes on a computer with an NVIDIA graphics card.</p></div>
+            <div class="tutorial-step-copy"><h4><span aria-hidden="true">III</span> Check and start</h4><p>RYBA shows which bonds are formed and broken: C1⁠–⁠C10 and C3⁠–⁠O4. If they are right, confirm the review, choose the method and select <strong>Search path</strong>. This example uses AIMNet2 and took about two minutes on a computer with an NVIDIA graphics card.</p></div>
             <figure class="overview-figure">
-              <a class="overview-image-link" href="assets/img/tutorial-ts-endpoints.png" data-overview-image data-image-title="Reactant and product before the search" data-image-alt="RYBA transition-state calculator with the reactant ketoprofen, the enediol product and the detected bond changes O4–H23 formed and C2–H23 broken." aria-label="View Reactant and product before the search at full size">
-                <span class="overview-image-stage"><img src="assets/img/tutorial-ts-endpoints.png" width="2058" height="1260" loading="lazy" decoding="async" alt="RYBA transition-state calculator with the reactant ketoprofen, the enediol product and the detected bond changes O4–H23 formed and C2–H23 broken."></span>
+              <a class="overview-image-link" href="assets/img/tutorial-claisen-endpoints.png" data-overview-image data-image-title="Reactant and product before the search" data-image-alt="RYBA transition-state calculator with allyl phenyl ether, the dienone product and the detected bond changes C1–C10 formed and C3–O4 broken." aria-label="View Reactant and product before the search at full size">
+                <span class="overview-image-stage"><img src="assets/img/tutorial-claisen-endpoints.png" width="2058" height="1260" loading="lazy" decoding="async" alt="RYBA transition-state calculator with allyl phenyl ether, the dienone product and the detected bond changes C1–C10 formed and C3–O4 broken."></span>
               </a>
-              <figcaption><span>Reactant and product · bond changes</span><a class="overview-open" href="assets/img/tutorial-ts-endpoints.png" data-overview-image data-image-title="Reactant and product before the search" data-image-alt="RYBA transition-state calculator with the reactant ketoprofen, the enediol product and the detected bond changes O4–H23 formed and C2–H23 broken.">View full image <span aria-hidden="true">↗</span></a></figcaption>
+              <figcaption><span>Reactant and product · bond changes</span><a class="overview-open" href="assets/img/tutorial-claisen-endpoints.png" data-overview-image data-image-title="Reactant and product before the search" data-image-alt="RYBA transition-state calculator with allyl phenyl ether, the dienone product and the detected bond changes C1–C10 formed and C3–O4 broken.">View full image <span aria-hidden="true">↗</span></a></figcaption>
             </figure>
           </li>
           <li class="tutorial-step">
-            <div class="tutorial-step-copy"><h4><span aria-hidden="true">IV</span> Check the transition state</h4><p>A transition state has exactly one imaginary vibration, here 2364.8i cm⁻¹. <strong>Animate mode</strong> shows the hydrogen moving between carbon and oxygen. RYBA also followed the path to both sides and reached the reactant and the product.</p><p>RYBA reports a partial IRC because the last part of the way down was a normal optimization.</p></div>
+            <div class="tutorial-step-copy"><h4><span aria-hidden="true">IV</span> Check the transition state</h4><p>A transition state has exactly one imaginary vibration, here 531.1i cm⁻¹. <strong>Animate mode</strong> shows the allyl group moving between oxygen and carbon. Both bonds are only partly there, C1⁠–⁠C10 at 2.10 Å and C3⁠–⁠O4 at 2.04 Å, and the six atoms form a chair.</p><p>RYBA also followed the path to both sides and reached the right bonds, but not the same conformers as the two endpoints. This is what “connectivity only” in the headline means. The smaller humps on the path are rotations of the allyl group.</p></div>
             <figure class="overview-figure">
-              <a class="overview-image-link" href="assets/img/overview-transition-state.png" data-overview-image data-image-title="Reaction path and transition state" data-image-alt="RYBA transition-state result for ketoprofen: 3D structure of the transition state, energy profile with a barrier of 332.71 kJ/mol and the imaginary mode at 2364.8i cm⁻¹." aria-label="View Reaction path and transition state at full size">
-                <span class="overview-image-stage"><img src="assets/img/overview-transition-state.png" width="2058" height="1260" loading="lazy" decoding="async" alt="RYBA transition-state result for ketoprofen: 3D structure of the transition state, energy profile with a barrier of 332.71 kJ/mol and the imaginary mode at 2364.8i cm⁻¹."></span>
+              <a class="overview-image-link" href="assets/img/overview-claisen-ts.png" data-overview-image data-image-title="Reaction path and transition state" data-image-alt="RYBA transition-state result for the Claisen rearrangement: 3D structure of the transition state, energy profile with a barrier of 167.38 kJ/mol and the imaginary mode at 531.1i cm⁻¹." aria-label="View Reaction path and transition state at full size">
+                <span class="overview-image-stage"><img src="assets/img/overview-claisen-ts.png" width="2058" height="1260" loading="lazy" decoding="async" alt="RYBA transition-state result for the Claisen rearrangement: 3D structure of the transition state, energy profile with a barrier of 167.38 kJ/mol and the imaginary mode at 531.1i cm⁻¹."></span>
               </a>
-              <figcaption><span>Transition state and energy profile</span><a class="overview-open" href="assets/img/overview-transition-state.png" data-overview-image data-image-title="Reaction path and transition state" data-image-alt="RYBA transition-state result for ketoprofen: 3D structure of the transition state, energy profile with a barrier of 332.71 kJ/mol and the imaginary mode at 2364.8i cm⁻¹.">View full image <span aria-hidden="true">↗</span></a></figcaption>
-            </figure>
-          </li>
-          <li class="tutorial-step is-text">
-            <div class="tutorial-step-copy"><h4><span aria-hidden="true">V</span> Calculate Gibbs energies</h4><p>Select <strong>Open in Results</strong>. For the reactant, the transition state and the product, select <strong>Use this geometry…</strong> and <strong>Refine</strong>, then run <strong>Frequencies and thermochemistry</strong> with the same method. Select <strong>Open in Results</strong> after each one.</p></div>
-          </li>
-          <li class="tutorial-step">
-            <div class="tutorial-step-copy"><h4><span aria-hidden="true">VI</span> Draw the diagram</h4><p>Open <strong>Reaction thermo</strong>, set three states and assign the three calculations. Choose Gibbs free energy and select <strong>Make graph</strong>. Labels, axis range and molecule pictures can be changed before export.</p></div>
-            <figure class="overview-figure">
-              <a class="overview-image-link" href="assets/img/tutorial-reaction-diagram.png" data-overview-image data-image-title="Gibbs energy diagram of the enolization" data-image-alt="RYBA reaction diagram for ketoprofen with relative Gibbs energies of 0 for ketoprofen, 322 for the transition state and 85.9 kJ/mol for the enediol." aria-label="View Gibbs energy diagram of the enolization at full size">
-                <span class="overview-image-stage"><img src="assets/img/tutorial-reaction-diagram.png" width="2058" height="1260" loading="lazy" decoding="async" alt="RYBA reaction diagram for ketoprofen with relative Gibbs energies of 0 for ketoprofen, 322 for the transition state and 85.9 kJ/mol for the enediol."></span>
-              </a>
-              <figcaption><span>Gibbs energies at 298 K · kJ/mol</span><a class="overview-open" href="assets/img/tutorial-reaction-diagram.png" data-overview-image data-image-title="Gibbs energy diagram of the enolization" data-image-alt="RYBA reaction diagram for ketoprofen with relative Gibbs energies of 0 for ketoprofen, 322 for the transition state and 85.9 kJ/mol for the enediol.">View full image <span aria-hidden="true">↗</span></a></figcaption>
+              <figcaption><span>Transition state and energy profile</span><a class="overview-open" href="assets/img/overview-claisen-ts.png" data-overview-image data-image-title="Reaction path and transition state" data-image-alt="RYBA transition-state result for the Claisen rearrangement: 3D structure of the transition state, energy profile with a barrier of 167.38 kJ/mol and the imaginary mode at 531.1i cm⁻¹.">View full image <span aria-hidden="true">↗</span></a></figcaption>
             </figure>
           </li>
           <li class="tutorial-step is-text">
-            <div class="tutorial-step-copy"><h4><span aria-hidden="true">VII</span> What the result means</h4><p>The barrier is 322 kJ/mol and the enediol lies 86 kJ/mol above ketoprofen. Such a barrier is far too high at room temperature. The direct shift is therefore not how ketoprofen enolizes in solution, where an acid, a base or water carries the hydrogen. To model that, include these molecules in the reactant and the product.</p><p>AIMNet2 barriers differ from published values by 15 kJ/mol on average and by up to 32 kJ/mol. RYBA’s Guide recommends OrbMol for barrier heights and DFT in ORCA for final values.</p></div>
+            <div class="tutorial-step-copy"><h4><span aria-hidden="true">V</span> Calculate Gibbs energies</h4><p>Select <strong>Open in Results</strong>. Send the transition state to <strong>Refine</strong> with <strong>Use this geometry…</strong> and run <strong>Frequencies and thermochemistry</strong>. Do not optimize it again, it would slide down to one side.</p><p>For the ether, the dienone and 2-allylphenol, search the conformers and take the lowest one. Run <strong>Optimization + frequencies</strong> with tight convergence. They must have no imaginary vibration. Select <strong>Open in Results</strong> after each calculation.</p></div>
+          </li>
+          <li class="tutorial-step">
+            <div class="tutorial-step-copy"><h4><span aria-hidden="true">VI</span> Draw the diagram</h4><p>Open <strong>Reaction thermo</strong>, set four states and assign the four calculations. Choose Gibbs free energy and select <strong>Make graph</strong>. Labels, axis range and molecule pictures can be changed before export.</p></div>
+            <figure class="overview-figure">
+              <a class="overview-image-link" href="assets/img/tutorial-claisen-diagram.png" data-overview-image data-image-title="Gibbs energy diagram of the Claisen rearrangement" data-image-alt="RYBA reaction diagram with relative Gibbs energies of 0 for allyl phenyl ether, 164 for the transition state, 31.1 for the dienone and −48.8 kJ/mol for 2-allylphenol." aria-label="View Gibbs energy diagram of the Claisen rearrangement at full size">
+                <span class="overview-image-stage"><img src="assets/img/tutorial-claisen-diagram.png" width="2058" height="1260" loading="lazy" decoding="async" alt="RYBA reaction diagram with relative Gibbs energies of 0 for allyl phenyl ether, 164 for the transition state, 31.1 for the dienone and −48.8 kJ/mol for 2-allylphenol."></span>
+              </a>
+              <figcaption><span>Gibbs energies at 298 K · kJ/mol</span><a class="overview-open" href="assets/img/tutorial-claisen-diagram.png" data-overview-image data-image-title="Gibbs energy diagram of the Claisen rearrangement" data-image-alt="RYBA reaction diagram with relative Gibbs energies of 0 for allyl phenyl ether, 164 for the transition state, 31.1 for the dienone and −48.8 kJ/mol for 2-allylphenol.">View full image <span aria-hidden="true">↗</span></a></figcaption>
+            </figure>
+          </li>
+          <li class="tutorial-step is-text">
+            <div class="tutorial-step-copy"><h4><span aria-hidden="true">VII</span> What the result means</h4><p>The barrier is 164 kJ/mol. This is too high for room temperature and fits a reaction that needs strong heating. The dienone lies 31 kJ/mol above the ether, 2-allylphenol 49 kJ/mol below it. The last step makes the ring aromatic again and pulls the whole reaction forward.</p><p>The line from the dienone to the phenol only connects the two energies. That step moves a hydrogen and has its own barrier, which was not calculated here.</p><p>AIMNet2 barriers differ from published values by 15 kJ/mol on average and by up to 32 kJ/mol. RYBA’s Guide recommends OrbMol for barrier heights and DFT in ORCA for final values. All energies are for the gas phase.</p></div>
           </li>
           </ol>
         <div class="tutorial-downloads">
           <p class="tutorial-files">Example files</p>
           <ul>
-            <li><a href="assets/examples/Ketoprofen_enolization_structures.xyz" download>Ketoprofen_enolization_structures.xyz</a> <span>Reactant, transition state and product · 5 KB</span></li>
-            <li><a href="assets/examples/Ketoprofen_enolization_path.xyz" download>Ketoprofen_enolization_path.xyz</a> <span>All 17 structures along the path · 30 KB</span></li>
-            <li><a href="assets/examples/Ketoprofen_enolization_diagram.svg" download>Ketoprofen_enolization_diagram.svg</a> <span>Finished diagram · 118 KB</span></li>
-            <li><a href="assets/examples/Ketoprofen_enolization_energies.csv" download>Ketoprofen_enolization_energies.csv</a> <span>Energies as a table · 1 KB</span></li>
-            <li><a href="assets/examples/Ketoprofen.ryba.zip" download>Ketoprofen.ryba.zip</a> <span>RYBA project with all results of tutorials II and III · 1.1 MB</span></li>
+            <li><a href="assets/examples/Claisen_rearrangement_structures.xyz" download>Claisen_rearrangement_structures.xyz</a> <span>Ether, transition state, dienone and phenol · 4 KB</span></li>
+            <li><a href="assets/examples/Claisen_rearrangement_path.xyz" download>Claisen_rearrangement_path.xyz</a> <span>All 17 structures along the path · 19 KB</span></li>
+            <li><a href="assets/examples/Claisen_rearrangement_diagram.svg" download>Claisen_rearrangement_diagram.svg</a> <span>Finished diagram · 180 KB</span></li>
+            <li><a href="assets/examples/Claisen_rearrangement_energies.csv" download>Claisen_rearrangement_energies.csv</a> <span>Energies as a table · 2 KB</span></li>
+            <li><a href="assets/examples/Claisen_rearrangement.ryba.zip" download>Claisen_rearrangement.ryba.zip</a> <span>RYBA project with all results of this tutorial · 521 KB</span></li>
           </ul>
         </div>
         </details>
         </div>
-        <p class="tutorial-note">Made with RYBA 1.43.0. To open the project file, select Load project on the start page.</p>
+        <p class="tutorial-note">Tutorials I and II were made with RYBA 1.43.0, tutorial III with the development version of 1.43.1. To open the project file, select Load project on the start page.</p>
       </div>
     </section>
 
